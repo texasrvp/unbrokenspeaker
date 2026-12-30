@@ -11,3 +11,14 @@
   [headers.values]
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Short links used by the business card QR codes
+[[redirects]]
+  from = "/contact"
+  to = "/#request"
+  status = 302
+
+[[redirects]]
+  from = "/book"
+  to = "https://www.amazon.com/dp/B0HCFY3C18"
+  status = 302
